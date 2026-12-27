@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "torchleet": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "torchleet-mcp"
+      ],
+      "env": {
+        "TORCHLEET_ROOT": "/Users/alex_wang/Desktop/TorchLeet"
+      },
+      "exposure": "direct"
+    }
+  }
+}
